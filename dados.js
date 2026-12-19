@@ -45,7 +45,7 @@ const SABORES = [
   { n: "Pomodoro", d: "Molho, Parmesão, Alho frito, Tomate, Orégano e azeitona", g: 49, b: 35 },
   { n: "Rúcula & Tomate Seco", d: "Molho, Mussarela, Rúcula e Tomate Seco", g: 50, b: 37 },
   { n: "Escarola", d: "Molho, Mussarela, Escarola, Alho, Parmesão, Orégano e Azeitonas", g: 47, b: 37 },
-  { n: "Toscana", d: "Molho, Mussarela, Linguiça calabresa desfiada e Tomate", g: 59, b: 36 },
+  { n: "Toscana", d: "Molho, Mussarela, Linguiça calabresa desfiada e Tomate", g: 49, b: 36 },
   { n: "Toscana 2", d: "Molho, Mussarela, Linguiça calabresa desfiada, Provolone, Alecrim, Cebola, orégano e azeitonas", g: 52, b: 37 },
 ];
 
